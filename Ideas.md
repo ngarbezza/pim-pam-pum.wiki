@@ -1,0 +1,1 @@
+* Mailers en Rails: vaidehijoshi.github.io/blog/2015/09/08/youve-got-mail-action-mailer-plus-letter-opener/

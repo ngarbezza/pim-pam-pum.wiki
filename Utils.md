@@ -13,3 +13,9 @@ curl -i -X POST -H "Content-Type:application/json" -d '{ "user": { "email": "adm
 
 
 curl -i -X GET -H "Content-Type:application/json" -H "X-User-Email:admin@pim-pam-pum.com" -H "X-Auth-Token:lala" http://localhost:3000/api/eventos
+
+
+
+###Autenticacion parte ember
+
+https://adibsaad.com/blog/setting-up-ember-cli-with-a-rails-back-end-and-token-authentication-authorization

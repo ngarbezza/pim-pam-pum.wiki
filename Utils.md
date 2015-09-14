@@ -2,8 +2,9 @@
 http://lucatironi.net/tutorial/2015/08/23/rails_api_authentication_warden/
 
 * login por curl: 
+rake db:setup
 
-curl -i -X POST -H "Content-Type:application/json" -d '{ "user": { "email": "admin@pim-pam-pum.com", "password": "password" } }' http://localhost:3000/api/sessions.json
+curl -i -X POST -H "Content-Type:application/json" -d '{ "user": { "email": "admin@pim-pam-pum.com", "password": "password" } }' http://localhost:3000/api/sessions
 
 * devuelve algo asi:
 {"user_email":"admin@pim-pam-pum.com","auth_token":"lala"}
@@ -11,4 +12,4 @@ curl -i -X POST -H "Content-Type:application/json" -d '{ "user": { "email": "adm
 * usar el token para mirar los eventos existentes :
 
 
-curl -i -X GET -H "Content-Type:application/json" -H "X-User-Email:pim-pam-pum@example.com" -H "X-Auth-Token:lala" http://localhost:3000/api/eventos.json
+curl -i -X GET -H "Content-Type:application/json" -H "X-User-Email:admin@pim-pam-pum.com" -H "X-Auth-Token:lala" http://localhost:3000/api/eventos

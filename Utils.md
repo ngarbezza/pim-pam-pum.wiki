@@ -23,3 +23,50 @@ https://adibsaad.com/blog/setting-up-ember-cli-with-a-rails-back-end-and-token-a
 codigo fuente del ejemplo:
 
 https://github.com/givanse/ember-cli-simple-auth-devise
+
+##registracion
+
+http://discuss.emberjs.com/t/best-way-to-implement-a-signup-form-with-ember-and-rails/8240
+
+You should treat user registration as simply creating another record in the store for the model and persisting this data to the Rails API.
+
+Suppose you have the next User (the name of the model should correspond to your Rails user model) model:
+
+// app/models/user.js
+import DS from 'ember-data';
+
+export default DS.Model.extend(  
+  email: DS.attr('string'),  
+  password: DS.attr('string')  
+});
+Then you would have a simple registration form in your Handlebars template:
+
+// app/templates/signup.hbs
+<form {{action 'createUser' on="submit"}}>
+  {{input type="text" value=userEmail placeholder="Email"}}
+  {{input type="password" value=userPassword placeholder="Password"}}
+  <button type="submit">Sign up</button>
+</form>
+And in your controller implement the action to create a user.
+
+// app/controllers/signup.js
+import Ember from 'ember';
+ 
+export default Ember.Controller.extend({
+  actions: {
+    createUser: function() {
+      var email = this.get('userEmail');
+      var password = this.get('userPassword');
+       
+      var user = this.store.createRecord('user', {
+        email: email,
+        password: password
+      });
+
+      user.save();
+     }
+   }
+});
+That's it. You only need to implement an action in controller in Rails to handle the incoming POST data and saving it to the database. You mentioned that you're using Devise, so it should be working by default then.
+
+The registration process can be also rewritten to use Ember Component but this one is also a clean and easy solution.

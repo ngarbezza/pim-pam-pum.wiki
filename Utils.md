@@ -1,8 +1,11 @@
 ### Auntenticacion token backend info:
 http://lucatironi.net/tutorial/2015/08/23/rails_api_authentication_warden/
 
+*levantar el server : rails serve
+
+*actuaizar la base: rake db:setup
+
 * login por curl: 
-rake db:setup
 
 curl -i -X POST -H "Content-Type:application/json" -d '{ "user": { "email": "admin@pim-pam-pum.com", "password": "password" } }' http://localhost:3000/api/sessions
 

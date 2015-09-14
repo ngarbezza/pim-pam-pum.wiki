@@ -19,3 +19,7 @@ curl -i -X GET -H "Content-Type:application/json" -H "X-User-Email:admin@pim-pam
 ###Autenticacion parte ember
 
 https://adibsaad.com/blog/setting-up-ember-cli-with-a-rails-back-end-and-token-authentication-authorization
+
+codigo fuente del ejemplo:
+
+https://github.com/givanse/ember-cli-simple-auth-devise

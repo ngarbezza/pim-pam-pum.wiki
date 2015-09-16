@@ -23,9 +23,17 @@ curl -i -X GET -H "Content-Type:application/json" -H "X-User-Email:admin@pim-pam
 
 https://adibsaad.com/blog/setting-up-ember-cli-with-a-rails-back-end-and-token-authentication-authorization
 
+libreria: https://github.com/jpadilla/ember-cli-simple-auth-token
+issue con request: https://github.com/jpadilla/ember-cli-simple-auth-token/issues/83
+
 codigo fuente del ejemplo:
 
 https://github.com/givanse/ember-cli-simple-auth-devise
+
+para hacer el request correcto al server, modificar `node_modules/ember-cli-simple-auth-token/addon/authenticators/token.js`:
+
+    //return authentication;
+    return { 'user': authentication };
 
 ##registracion
 

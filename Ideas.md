@@ -3,3 +3,4 @@
   * tutorial: https://www.codementor.io/ember-js/tutorial/ember-simple-auth-torii-fetch-user-data
   * otro tutorial: http://micahjon.com/setting-up-custom-authorization-in-ember-cli-using-google-oauth2-for-the-initial-login/
   * repo: https://github.com/Vestorly/torii
+* plugin Ember para compartir en redes sociales: https://github.com/plyfe/ember-social

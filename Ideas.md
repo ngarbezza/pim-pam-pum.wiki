@@ -4,3 +4,4 @@
   * otro tutorial: http://micahjon.com/setting-up-custom-authorization-in-ember-cli-using-google-oauth2-for-the-initial-login/
   * repo: https://github.com/Vestorly/torii
 * plugin Ember para compartir en redes sociales: https://github.com/plyfe/ember-social
+* abstraer el uso de localStorage en Ember: http://stackoverflow.com/questions/18528849/how-to-use-html5-local-storage-with-ember-js

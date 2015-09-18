@@ -2,7 +2,7 @@
 
 * `git clone https://github.com/ngarbezza/pim-pam-pum-backend.git`
 * `cd` a la carpeta del proyecto
-* instalar Ruby 2.2.2 (se recomienda usar [RVM](https://rvm.io/rvm/install) o [rbenv](https://github.com/sstephenson/rbenv))
+* instalar Ruby 2.2.2 (se recomienda usar [RVM](https://rvm.io/rvm/install) o [rbenv](https://github.com/sstephenson/rbenv)) y Bundler (`gem install bundler`)
 * `bundle install` (instala las dependencias del proyecto)
 * `bundle exec rake db:migrate` (ejecuta los cambios en las entidades)
 * `bundle exec rake db:setup` (crea datos de prueba)

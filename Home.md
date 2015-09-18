@@ -13,8 +13,8 @@
 * `git clone https://github.com/ngarbezza/pim-pam-pum.git`
 * `cd` a la carpeta del proyecto
 * Instalar Ember-CLI:
-`npm install -g ember-cli`
-`npm install -g phantomjs`
-* `npm install`
-* `bower install`
+
+        npm install -g ember-cli
+        npm install -g phantomjs
+* `npm install && bower install` (descarga las dependencias)
 * `ember server` (levanta la aplicación en el puerto `4200`)

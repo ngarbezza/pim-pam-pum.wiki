@@ -12,6 +12,7 @@
 
 * `git clone https://github.com/ngarbezza/pim-pam-pum.git`
 * `cd` a la carpeta del proyecto
+* Instalar Node 0.12 (puede usarse [nvm](https://github.com/creationix/nvm))
 * Instalar Ember-CLI:
 
         npm install -g ember-cli

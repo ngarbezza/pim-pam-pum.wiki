@@ -14,4 +14,9 @@ En la ruta de ember, se puede hacer en el `beforeModel`, la propiedad `session.i
 Ejemplo: 
 ```javascript
 npm install ember-validations --save-dev
+
 ```
+
+###Info de validaciones:
+
+https://www.npmjs.com/package/ember-validations

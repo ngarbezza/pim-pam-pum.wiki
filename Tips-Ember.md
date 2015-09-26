@@ -20,3 +20,8 @@ npm install ember-validations --save-dev
 ###Info de validaciones:
 
 https://www.npmjs.com/package/ember-validations
+
+### Recibir errores del backend
+
+`render status: 422, json: la respuesta`
+http://suffix.be/blog/ember-data-error-handling

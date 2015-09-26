@@ -9,3 +9,9 @@ En la ruta de ember, se puede hacer en el `beforeModel`, la propiedad `session.i
     }
   },
 ```
+
+### instalar un packete npm, y que se guarde en el proyecto se agrega '--save-dev'
+Ejemplo: 
+```javascript
+npm install ember-validations --save-dev
+```

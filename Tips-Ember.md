@@ -28,3 +28,7 @@ render status: 422, json: la respuesta
 ```
 
 http://suffix.be/blog/ember-data-error-handling
+
+parte frontend:
+
+http://emberjs.com/api/data/classes/DS.Errors.html

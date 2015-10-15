@@ -1,3 +1,17 @@
+### Crear rutas anidadas
+
+`ember generate route eventos/crear`
+
+Esto va a agregar `crear` como ruta dentro de eventos:
+
+```javascript
+this.route('eventos', function() {
+  this.route('crear');
+});
+```
+
+Y va a crear archivos de ruta y de template.
+
 ### Redirect si no está autenticado
 
 En la ruta de ember, se puede hacer en el `beforeModel`, la propiedad `session.isAuthenticated` devuelve `true` si el usuario está autenticado, y se puede usar acá y en los controllers.

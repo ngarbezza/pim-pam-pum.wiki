@@ -35,14 +35,41 @@ npm install ember-validations --save-dev
 
 https://www.npmjs.com/package/ember-validations
 
-### Recibir errores del backend
+### Manejar sucess/error al crear entidades
+
+#### Backend
+
+Para el caso success, se devuelve el objeto creado, junto con el status `:ok` (200)
+
+```ruby
+render status: :ok, json: objeto.to_json
+```
+
+Y para el caso de error:
 
 ```ruby
 render status: 422, json: la respuesta
 ```
 
-http://suffix.be/blog/ember-data-error-handling
+#### Frontend
 
-parte frontend:
+Se handlea con los promises que retorna el `save()`. Ejemplo:
 
-http://emberjs.com/api/data/classes/DS.Errors.html
+```javascript
+var user = self.store.createRecord('user', {
+  username: self.get('username'),
+  email: self.get('userEmail'),
+  password: self.get('userPassword')
+});
+
+user.save().then(function (user) {
+  // caso success
+}, function (error) {
+  // caso error
+});
+```
+
+#### Más info:
+
+- http://suffix.be/blog/ember-data-error-handling
+- http://emberjs.com/api/data/classes/DS.Errors.html

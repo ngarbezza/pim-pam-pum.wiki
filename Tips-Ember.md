@@ -14,6 +14,21 @@ Y va a crear archivos de ruta y de template.
 
 ### Redirect si no está autenticado
 
+Existe el mixin `AuthenticatedRoute` que si se incluye en la ruta deseada, redirige al login. Ejemplo:
+
+```javascript
+import Ember from 'ember';
+import AuthenticatedRoute from './authenticated-route';
+
+export default Ember.Route.extend(AuthenticatedRoute, {
+
+  model: function () {
+    return this.store.findAll('invitacion');
+  }
+});
+
+```
+
 En la ruta de ember, se puede hacer en el `beforeModel`, la propiedad `session.isAuthenticated` devuelve `true` si el usuario está autenticado, y se puede usar acá y en los controllers.
 
 ```javascript

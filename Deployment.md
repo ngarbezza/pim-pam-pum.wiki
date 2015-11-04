@@ -33,3 +33,4 @@ TODO
 3. Agregar addon de postgres: `heroku addons:create heroku-postgresql:hobby-dev -a <nombre-app-de-heroku>`
 4. Deployar con un `git push` al remote de esta aplicación
 5. Setup de la base de datos: `heroku run rake db:setup -a <nombre-app-de-heroku>`
+heroku addons:create sendgrid:starter -a pim-pam-pum-backend

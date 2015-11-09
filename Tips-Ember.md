@@ -1,3 +1,7 @@
+### Traer siempre datos actualizados del server
+
+Usando ember-data, hay que tener cuidado con `findAll` y `findRecord` que cachean resultados y no siempre hacen requests al server. Para forzarlo, se puede usar `query`. Por ejemplo, para reemplazar un `findAll`: `return this.store.query('evento', {});`
+
 ### Crear rutas anidadas
 
 `ember generate route eventos/crear`

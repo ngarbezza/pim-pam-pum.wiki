@@ -9,7 +9,10 @@ En ambos casos, el deploy automático es responsabilidad de Heroku.
 
 ## Deploy manual
 
-TODO
+Para disparar un nuevo build en Heroku, sin cambios en el codigo:
+
+`git commit --allow-empty -m "empty commit"`
+`git push heroku <branch>:master`
 
 ## Tareas after-deploy
 

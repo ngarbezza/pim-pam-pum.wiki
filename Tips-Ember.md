@@ -1,3 +1,11 @@
+### Propiedad computada de un array
+
+```javascript
+isInvalid: function () {
+  return this.get('invitadosAAgregar').length == 0;
+}.property('invitadosAAgregar.[]')
+```
+
 ### Traer siempre datos actualizados del server
 
 Usando ember-data, hay que tener cuidado con `findAll` y `findRecord` que cachean resultados y no siempre hacen requests al server. Para forzarlo, se puede usar `query`. Por ejemplo, para reemplazar un `findAll`: `return this.store.query('evento', {});`

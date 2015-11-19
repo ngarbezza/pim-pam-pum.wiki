@@ -2,7 +2,7 @@ Estamos utilizando la siguiente librería: https://github.com/manzhikov/yahoo_we
 
 Ejemplo de respuesta:
 
-```json
+```ruby
 {
   "title"=>"Yahoo! Weather - Wilde, AR",
   "link"=>"http://us.rd.yahoo.com/dailynews/rss/weather/Wilde__AR/*http://weather.yahoo.com/forecast/ARBA1876_f.html",

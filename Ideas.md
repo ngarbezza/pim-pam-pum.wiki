@@ -5,3 +5,6 @@
   * repo: https://github.com/Vestorly/torii
 * plugin Ember para compartir en redes sociales: https://github.com/plyfe/ember-social
 * abstraer el uso de localStorage en Ember: http://stackoverflow.com/questions/18528849/how-to-use-html5-local-storage-with-ember-js
+* para ubicación:
+  * http://www.ember-leaflet.com/docs
+  * geocoding (para traducir coordenadas a direcciones y viceversa): https://github.com/Esri/esri-leaflet-geocoder

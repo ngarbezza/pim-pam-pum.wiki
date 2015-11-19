@@ -8,3 +8,4 @@
 * para ubicación:
   * http://www.ember-leaflet.com/docs
   * geocoding (para traducir coordenadas a direcciones y viceversa): https://github.com/Esri/esri-leaflet-geocoder
+* para botones que disparan una acción en el server: https://github.com/dockyard/ember-async-button
